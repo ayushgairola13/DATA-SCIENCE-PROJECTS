@@ -11,7 +11,7 @@ DATASET:
 audio_url = "https://techgurudehradun.in/audio.wav"
 
 APPROACH:
-* Load the audio from the URL
+* Load the audio from the URL and tokenise the text into words.
 * Prepare the audio for the model
 * Run the model to get the speech-to-text data
 * Convert the model’s output into readable text
