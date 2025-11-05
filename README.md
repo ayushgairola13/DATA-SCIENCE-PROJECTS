@@ -1,4 +1,4 @@
-PROJECT : TRANSCRIBES AUDIO to TEXT 
+TRANSCRIBES AUDIO TO TEXT
 
 OVERVIEW:
 This project is an audio-to-text transcription tool trained on  pretrained speech model i.e Facebook "Wav2Vec2". The tool takes a spoken audio file, analyzes it, and then outputs the same words in text form.
