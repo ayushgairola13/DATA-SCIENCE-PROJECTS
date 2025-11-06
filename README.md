@@ -6,6 +6,7 @@ This project is an audio-to-text transcription tool trained on  pretrained speec
 FEATURES:
 
 Uses **Facebook Wav2Vec2 Large 960h** pretrained speech model to replace following URL from audio-to-text.
+
 audio_url = "https://techgurudehradun.in/audio.wav"
 
 
