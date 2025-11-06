@@ -32,9 +32,3 @@ RESULT:
  If you give this function an audio URL with spoken language, it will return the texT
  i.e TRY OUR FRETEXT TO SPEECH W A V FILE GENERATOR IMMEDIATELY JUST ADD SOME TEXT INTO THE SCRIPT FILLD CHOOSE A VOICE AND CLICK CREATE ARDIO TO CREATE W A V FLE FROM TEXT YOU CAN MAKE TWENTY TEXT TO VOICE WHAT FILES FREE
 
-
-TRANSCRIBES AUDIO TO TEXT
-This project is an audio-to-text transcription tool trained on pretrained speech model i.e Facebook "Wav2Vec2". The tool takes a spoken audio file, analyzes it, and then outputs the same words in text form.
-
-Installation
-Use the package manager pip to install foobar.
