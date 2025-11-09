@@ -40,7 +40,7 @@ installed  the following Python libraries using PIP before running the project:
 
 7. Return the final transcription result.
 
-🧾 Example Output
+Example Output
 
 Input URL:
 
