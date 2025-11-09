@@ -1,34 +1,63 @@
-#TRANSCRIBES AUDIO TO TEXT
+Audio to Text Transcription 
 
-OVERVIEW:
-This project is an audio-to-text transcription tool trained on  pretrained speech model i.e Facebook "Wav2Vec2". The tool takes a spoken audio file, analyzes it, and then outputs the same words in text form.
+🧠 Overview
 
-FEATURES:
+This project performs automatic speech recognition (ASR) using the Facebook Wav2Vec2-Large-960h pretrained model imported from transformer.
+It converts any spoken audio file (URL-based) into text transcription automatically.
 
-Uses **Facebook Wav2Vec2 Large 960h** pretrained speech model to transcribe following URL content from audio-to-text.
+🚀 Features
+
+* Utilizes Facebook’s Wav2Vec2 Large 960h pretrained model.
+* Transcribes spoken audio from URL to text format.
+* Handles resampling automatically to 16kHz for model compatibility.
+* Returns accurate word-level transcription for clear speech input.
+
+🧩 Required Libraries
+
+installed  the following Python libraries using PIP before running the project:
+
+* torch
+* requests
+* soundfile as sf
+* librosa
+* From transformers import Wav2Vec2Processor, Wav2Vec2ForCTC
+
+
+
+🧭 Approach
+
+1. Download the audio file from a given URL.
+
+2. Load and preprocess the audio data.
+
+3. Resample to 16kHz (if needed) for model compatibility.
+
+4. Tokenize the audio for the model.
+
+5. Run inference using the pretrained Wav2Vec2 model.
+
+6. Decode the output logits into human-readable text.
+
+7. Return the final transcription result.
+
+🧾 Example Output
+
+Input URL:
 
 audio_url = "https://techgurudehradun.in/audio.wav"
 
 
-REQUIRED LIBRAIRIES:
+Transcription Output:
 
-*  Torch
-*  Request
-*  Soundfile
-*  Librosa
+TRY OUR FREE TEXT TO SPEECH WAV FILE GENERATOR IMMEDIATELY JUST ADD SOME TEXT INTO THE SCRIPT FIELD CHOOSE A VOICE AND CLICK CREATE AUDIO TO CREATE WAV FILE FROM TEXT YOU CAN MAKE TWENTY TEXT TO VOICE WAV FILES FREE
 
-   
-APPROACH:
+🧰 Result Summary
 
-* Load the audio from the URL and tokenise the text into words.
-* Prepare the audio for the model
-* Run the model to get the speech-to-text data
-* Convert the model’s output into readable text
-* return transcription gives back the text version of the spoken words from the audio, completing the transcription process.
+* Converts any spoken audio from a URL into clean English text.
+* Automatically handles preprocessing, resampling, and decoding.
+* Useful for transcription, voice data labeling, and speech analytics tasks.
 
 
-RESULT:
 
- If you give this function an audio URL with spoken language, it will return the texT
- i.e TRY OUR FRETEXT TO SPEECH W A V FILE GENERATOR IMMEDIATELY JUST ADD SOME TEXT INTO THE SCRIPT FILLD CHOOSE A VOICE AND CLICK CREATE ARDIO TO CREATE W A V FLE FROM TEXT YOU CAN MAKE TWENTY TEXT TO VOICE WHAT FILES FREE
+
 
