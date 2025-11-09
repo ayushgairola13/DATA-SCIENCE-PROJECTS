@@ -59,6 +59,8 @@ TRY OUR FREE TEXT TO SPEECH WAV FILE GENERATOR IMMEDIATELY JUST ADD SOME TEXT IN
 * Useful for transcription, voice data labeling, and speech analytics tasks.
 
 
-
+## **Author**
+**Ayush Gairola**
+*Data Science Trainee*
 
 
