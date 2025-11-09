@@ -62,6 +62,9 @@ TRY OUR FREE TEXT TO SPEECH WAV FILE GENERATOR IMMEDIATELY JUST ADD SOME TEXT IN
 ## **Author**
 **Ayush Gairola**
 *Data Science Trainee*
+(https://www.linkedin.com/in/ayush-gairola1310/)
+(https://github.com/ayushgairola13)
+
 
 
 
